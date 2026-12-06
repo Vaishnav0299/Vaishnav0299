@@ -14,16 +14,16 @@
     </filter>
   </defs>
   <rect width="880" height="240" rx="14" fill="url(#act_bg)" stroke="#d97706" stroke-opacity="0.45"/>
-  <text x="24" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#fbbf24">📈 Contribution Activity Velocity (1154 Total Contributions)</text>
+  <text x="24" y="32" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="700" fill="#fbbf24">📈 Contribution Activity Velocity (1159 Total Contributions)</text>
   <text x="856" y="32" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="12" fill="#d97706">2025 – 2026</text>
   <!-- Horizontal Gridlines -->
   <line x1="55" y1="55" x2="825" y2="55" stroke="#291c10" stroke-dasharray="4"/>
   <line x1="55" y1="125.0" x2="825" y2="125.0" stroke="#291c10" stroke-dasharray="4"/>
   <line x1="55" y1="195" x2="825" y2="195" stroke="#451a03" stroke-width="1.5"/>
   <!-- Area Fill -->
-  <path d="M 55.0,192.7 C 90.0,192.7 90.0,190.4 125.0,190.4 C 160.0,190.4 160.0,195.0 195.0,195.0 C 230.0,195.0 230.0,171.5 265.0,171.5 C 300.0,171.5 300.0,154.0 335.0,154.0 C 370.0,154.0 370.0,129.6 405.0,129.6 C 440.0,129.6 440.0,55.0 475.0,55.0 C 510.0,55.0 510.0,131.9 545.0,131.9 C 580.0,131.9 580.0,90.9 615.0,90.9 C 650.0,90.9 650.0,164.6 685.0,164.6 C 720.0,164.6 720.0,147.1 755.0,147.1 C 790.0,147.1 790.0,185.8 825.0,185.8 L 825.0,195.0 L 55.0,195.0 Z" fill="url(#act_area)"/>
+  <path d="M 55.0,192.7 C 90.0,192.7 90.0,190.4 125.0,190.4 C 160.0,190.4 160.0,195.0 195.0,195.0 C 230.0,195.0 230.0,171.6 265.0,171.6 C 300.0,171.6 300.0,153.7 335.0,153.7 C 370.0,153.7 370.0,129.4 405.0,129.4 C 440.0,129.4 440.0,55.0 475.0,55.0 C 510.0,55.0 510.0,131.7 545.0,131.7 C 580.0,131.7 580.0,90.8 615.0,90.8 C 650.0,90.8 650.0,164.7 685.0,164.7 C 720.0,164.7 720.0,147.3 755.0,147.3 C 790.0,147.3 790.0,185.8 825.0,185.8 L 825.0,195.0 L 55.0,195.0 Z" fill="url(#act_area)"/>
   <!-- Line Stroke -->
-  <path d="M 55.0,192.7 C 90.0,192.7 90.0,190.4 125.0,190.4 C 160.0,190.4 160.0,195.0 195.0,195.0 C 230.0,195.0 230.0,171.5 265.0,171.5 C 300.0,171.5 300.0,154.0 335.0,154.0 C 370.0,154.0 370.0,129.6 405.0,129.6 C 440.0,129.6 440.0,55.0 475.0,55.0 C 510.0,55.0 510.0,131.9 545.0,131.9 C 580.0,131.9 580.0,90.9 615.0,90.9 C 650.0,90.9 650.0,164.6 685.0,164.6 C 720.0,164.6 720.0,147.1 755.0,147.1 C 790.0,147.1 790.0,185.8 825.0,185.8" fill="none" stroke="#fbbf24" stroke-width="3" filter="url(#act_glow)"/>
+  <path d="M 55.0,192.7 C 90.0,192.7 90.0,190.4 125.0,190.4 C 160.0,190.4 160.0,195.0 195.0,195.0 C 230.0,195.0 230.0,171.6 265.0,171.6 C 300.0,171.6 300.0,153.7 335.0,153.7 C 370.0,153.7 370.0,129.4 405.0,129.4 C 440.0,129.4 440.0,55.0 475.0,55.0 C 510.0,55.0 510.0,131.7 545.0,131.7 C 580.0,131.7 580.0,90.8 615.0,90.8 C 650.0,90.8 650.0,164.7 685.0,164.7 C 720.0,164.7 720.0,147.3 755.0,147.3 C 790.0,147.3 790.0,185.8 825.0,185.8" fill="none" stroke="#fbbf24" stroke-width="3" filter="url(#act_glow)"/>
   <!-- Data Points and Month Labels -->
   <circle cx="55.0" cy="192.7" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="55.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Jan</text>
@@ -31,30 +31,30 @@
   <text x="125.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Feb</text>
   <circle cx="195.0" cy="195.0" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="195.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Mar</text>
-  <circle cx="265.0" cy="171.5" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <circle cx="265.0" cy="171.6" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="265.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Apr</text>
-  <text x="265.0" y="163.1" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">51</text>
-  <circle cx="335.0" cy="154.0" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="265.0" y="163.2" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">51</text>
+  <circle cx="335.0" cy="153.7" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="335.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">May</text>
-  <text x="335.0" y="145.6" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">89</text>
-  <circle cx="405.0" cy="129.6" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="335.0" y="145.3" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">90</text>
+  <circle cx="405.0" cy="129.4" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="405.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Jun</text>
-  <text x="405.0" y="121.2" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">142</text>
+  <text x="405.0" y="121.0" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">143</text>
   <circle cx="475.0" cy="55.0" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="475.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Jul</text>
-  <text x="475.0" y="46.6" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">304</text>
-  <circle cx="545.0" cy="131.9" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="475.0" y="46.6" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">305</text>
+  <circle cx="545.0" cy="131.7" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="545.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Aug</text>
-  <text x="545.0" y="123.5" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">137</text>
-  <circle cx="615.0" cy="90.9" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="545.0" y="123.3" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">138</text>
+  <circle cx="615.0" cy="90.8" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="615.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Sep</text>
-  <text x="615.0" y="82.5" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">226</text>
-  <circle cx="685.0" cy="164.6" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="615.0" y="82.4" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">227</text>
+  <circle cx="685.0" cy="164.7" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="685.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Oct</text>
-  <text x="685.0" y="156.2" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">66</text>
-  <circle cx="755.0" cy="147.1" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
+  <text x="685.0" y="156.3" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">66</text>
+  <circle cx="755.0" cy="147.3" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="755.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Nov</text>
-  <text x="755.0" y="138.7" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">104</text>
+  <text x="755.0" y="138.9" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">104</text>
   <circle cx="825.0" cy="185.8" r="4" fill="#ea580c" stroke="#fbbf24" stroke-width="2"/>
   <text x="825.0" y="215" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="11" fill="#a8a29e">Dec</text>
   <text x="825.0" y="177.4" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10" font-weight="700" fill="#fbbf24">20</text>
